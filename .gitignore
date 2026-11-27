@@ -1,0 +1,8 @@
+# Jeux de données téléchargés (MNIST)
+data/
+# Modèles et images générés à l'exécution
+*.pt
+*.pth
+graphe_operations.png
+.ipynb_checkpoints/
+__pycache__/
